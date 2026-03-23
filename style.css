@@ -1,0 +1,108 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: 0;
+}
+
+body {
+    position: relative;
+    height: 100vh;
+    background-image: url(img/Hero\ Image.svg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    font-family: 'Poppins';
+}
+
+.text-color {
+    color: #FFFFFF;
+}
+
+.font {
+    font-size: 16px;
+}
+
+header {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    padding: 39px 0 39px 0;
+}
+
+.logo {
+    background-color: #1EA59A;
+    padding:10px 20px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+}
+
+ul {
+    display: flex;
+    gap: 40px;
+}
+
+li {
+    list-style: none;
+    cursor:pointer;
+}
+
+.menu {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+}
+
+.social-networks {
+    display: flex;
+    gap: 24px;
+    cursor:pointer;
+}
+
+.hero-section {
+    position: relative;
+    margin-left: auto;
+    padding:30px;
+    height: 638px;
+    background-color: #1A52E4CC;
+    border-top-left-radius: 60px;
+    padding: 95px 124px 94px 106px;
+    width:40%;
+}
+
+.hero-content {
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    gap: 32px;
+}
+
+.hero-section h1 {
+    font-size: 75px;
+    font-weight: 600;
+    line-height: 85px;
+}
+
+.hero-section p {
+    font-weight: 400;
+    color: #d1cfcf;
+}
+
+.btn-work-with-us {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding:20px 25px;
+    color: black;
+    background-color: #FFFFFF;
+    border: none;
+    border-radius: 30px;
+    font-weight: 600;
+    cursor:pointer;
+    width:30%
+}
